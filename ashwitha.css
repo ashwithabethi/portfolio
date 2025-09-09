@@ -1,0 +1,14 @@
+*{
+    color: deeppink;
+    background-color: rgb(32, 218, 187);
+    text-align:center;
+padding-top:10px;
+border: 2px solid rgb(218, 32, 85);
+margin-top: 10px 2px ;
+}
+.hobbies{
+    color: chocolate;
+    margin-right: 10px 10px;
+    padding-left :2px;
+    font-size:small;
+}

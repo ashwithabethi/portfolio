@@ -1,0 +1,20 @@
+<html>
+    <head> 
+        <title>UNIVERSAL SELECTOR</title>
+        <STYLE>
+            *{
+                color:green;
+            }
+            h2{
+                background-color: aqua;
+            }
+            #-{
+                color:violet;
+
+            }
+            .ashu{
+                color: mediumvioletred;
+            }
+            </style>
+    </head>
+</html>
